@@ -8,7 +8,7 @@ Contributions are always welcome, please feel free to message or fork with sugge
 All code is written by me (Solveig Løvseth). AI (copilot) has been used to troubleshoot, but not for code generation.
 
 ## Citation
-If you want to cite this project, please use the citation (APA) below:
+If you want to cite this project, please use the citation (APA) below:  
 Løvseth, S. (2026). Storytel-audiobooks. Academic source.
 
 ![Tegning av en rosa bokorm](Bilder/Bokorm.png)
