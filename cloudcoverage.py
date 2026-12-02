@@ -5,12 +5,15 @@ import requests
 
 # defining a function that returns the cloudcoverage on a given date
 def cloudy(date):
-    client_ID = "5b083d5a-6244-436c-af71-caca0e531c1e"
+    if pd.isna(date):
+        return np.nan
+
+    client_ID = "abf78dcd-08a7-4c68-81ba-e2518a52852d"
     url = "https://frost.met.no/observations/v0.jsonld"
     params = {
         "sources" : "SN90450",
         "elements" : "cloud_area_fraction",
-        "referencetime" : date,
+        "referencetime" : pd.Timestamp(date).isoformat(),
     }
     # definig parameters for the API
     response = requests.get(url, params=params, auth = (client_ID, ''))
