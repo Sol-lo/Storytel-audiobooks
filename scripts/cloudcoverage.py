@@ -5,6 +5,20 @@ import requests
 
 # defining a function that returns the cloudcoverage on a given date
 def cloudy(date):
+    """Return the cloud-area-fraction observation for station SN90450 (meterological station in Tromsø).
+
+    Missing dates return ``numpy.nan`` without making an API request.
+
+    Args:
+        date: A date-like value accepted by ``pandas.Timestamp``.
+
+    Returns:
+        The first matching cloud-area-fraction value, or ``numpy.nan`` if the
+        date is missing.
+
+    Raises:
+        requests.RequestException: If the Frost API request fails.
+    """
     if pd.isna(date):
         return np.nan
 
